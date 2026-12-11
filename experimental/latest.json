@@ -1,9 +1,9 @@
 {
     "schemaVersion":  1,
-    "version":  "1.0.41",
-    "assetPath":  "releases/1.0.41/windows-setup-tool.zip",
-    "sha256":  "925427a448e5ed4154c537b23cfcf7f21c4c577435999365b23b867dd542db40",
-    "sizeBytes":  208557,
+    "version":  "1.0.42",
+    "assetPath":  "releases/1.0.42/windows-setup-tool.zip",
+    "sha256":  "1a1fa5db8d90170efc53ea2c8fdf72e676662a4f9cce71106d05692125532251",
+    "sizeBytes":  213038,
     "releaseNotes":  "",
     "channel":  "experimental"
 }
